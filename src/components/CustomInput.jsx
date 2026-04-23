@@ -13,7 +13,11 @@ export default function CustomInput({
   multiline = false,
   numberOfLines = 1,
 }) {
-  const [isPasswordVisible, setIsPasswordVisible] = React.useState(false);
+   const [isPasswordVisible, setIsPasswordVisible] = useState(false);
+
+  function togglePassword() {
+    setIsPasswordVisible(!isPasswordVisible);
+  }
 
   return (
     <View style={styles.container}>
