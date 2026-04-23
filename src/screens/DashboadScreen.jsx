@@ -100,7 +100,7 @@ export default function DashboardScreen({ navigation }) {
           <Text style={styles.dateText}>{today}</Text>
         </View>
         <TouchableOpacity onPress={handleLogout} style={styles.logoutBtn}>
-          <Icon name="logout" size={22} color="#6366F1" />
+          <Icon name="logout" size={22} color="#F40772" />
         </TouchableOpacity>
       </View>
 
@@ -178,7 +178,7 @@ export default function DashboardScreen({ navigation }) {
                   <Icon
                     name={task.completed ? 'checkbox-marked' : 'checkbox-blank-outline'}
                     size={24}
-                    color={task.completed ? '#6366F1' : '#D1D5DB'}
+                    color={task.completed ? '#F40772' : '#D1D5DB'}
                   />
                 </TouchableOpacity>
                 <View style={styles.taskInfo}>
@@ -205,7 +205,7 @@ export default function DashboardScreen({ navigation }) {
                     style={styles.actionBtn}
                     onPress={() => navigation.navigate('EditTask', { task })}
                   >
-                    <Icon name="pencil-outline" size={18} color="#6366F1" />
+                    <Icon name="pencil-outline" size={18} color="#F40772" />
                   </TouchableOpacity>
                   <TouchableOpacity
                     style={styles.actionBtn}
